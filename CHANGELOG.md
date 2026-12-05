@@ -1,3 +1,49 @@
+# HSD 0.8.5 (238) и DriveDeck-HSD 0.7.5 (392)
+
+Для Android 11 и новее. Установите оба APK поверх предыдущего официального выпуска. Если у вас уже DriveDeck 392, достаточно обновить HSD. Для Android Auto нужен действительный сертификат AA, который принимает ваша магнитола.
+
+[Скачать HSD 0.8.5](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/HSD-0.8.5.apk) · [Скачать DriveDeck 0.7.5](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/DriveDeck-HSD-0.7.5-code392.apk) · [English](#v085-en)
+
+## Главное после 0.8.4
+
+1. **Мобильный интернет при беспроводном подключении.** HSD может направить связь с магнитолой по Wi-Fi, а интернет для карт и музыки оставить на мобильной сети. Если раньше вы вручную выбирали сеть автомобиля в настройках Android, используйте пункт «Wi-Fi магнитолы через HSD» в настройках подключения, где он доступен. Если Android сам подключается к этой сети ещё до старта HSD, отключите для неё автоподключение.
+2. **Следующая поездка и возврат из меню автомобиля.** Исправлены случаи, когда после отключения USB приходилось нажимать «Остановить» или заново запускать рабочий стол. Доработаны повторное открытие USB и восстановление DriveDeck на Android 17. В беспроводном CarPlay исправлена кнопка выхода в штатное меню. В Android Auto доработан возврат изображения после камеры и штатного меню.
+3. **DriveDeck на главном экране.** Исправлены падения при выборе приложения свайпом от нижней полосы виджета и зависание при закрытии окна. Доработано переключение приложений между главным экраном, сплитом и полноэкранным режимом. Кнопкам выхода из полноэкранного приложения выделено место сбоку.
+4. **Музыка, навигация и звонки.** Исправлено восстановление музыки в Android Auto после звонка, когда плеер уже играл, а колонки молчали. На проводном Jolion доработано смешивание музыки и голосовых подсказок. В CarPlay исправлена синхронизация звука при задержке кодирования, в CarLife по USB уменьшено влияние видеопотока карты на передачу музыки.
+5. **«Звонки через HSD».** Bluetooth-гарнитура и громкая связь автомобиля имеют приоритет. Проводные Android Auto, CarPlay и CarLife могут использовать магнитолу для разговора на Android 12 и новее, когда телефон распознаёт её динамики и микрофон. Беспроводной режим доступен в совместимых связках Android Auto с Android 13 и новее. Выбранное вручную устройство сохраняется до конца разговора.
+6. **Настройки DriveDeck можно перенести.** В меню «Система → Конфигурация и пресеты» можно сохранить настройки в ZIP, выбрать папку через системное окно или сразу записать копию в «Загрузки». Исправлено открытие окна сохранения и восстановления с экрана проекции.
+7. **Карта и подсказки на приборной панели.** Исправлено чтение расстояний с разделителями тысяч — например, «1 200 м» могло превратиться в «200 м». Доработаны подсказки Яндекс Навигатора и 2ГИС при смене навигатора. Состав подсказки зависит от данных приложения и возможностей приборной панели. В CarPlay доработано масштабирование карты двумя пальцами на магнитолах, передающих оба касания.
+8. **Ещё один вариант подключения — Car-Link (CarAuto Global).** Появились экспериментальные режимы по USB и Wi-Fi. На программном приёмнике проверены видео, звук, касания и повторное соединение. Для CarbitLink улучшена обработка запросов магнитолы. На части штатных ГУ CarAuto запуск видео остаётся открытым, а на Hongqi с сообщением `license not found` прямое подключение CarbitLink пока не подтверждено.
+9. **Активация и звук приложений.** HSD повторно использует сохранённое сопряжение Wi-Fi. Если Android отключил беспроводную отладку и службе требуется перезапуск, открыть настройки можно из уведомления. При недоступном захвате звука HSD показывает, когда нужно разрешить передачу звука приложений на сеанс.
+10. **Размер APK и диагностика звука.** Универсальный APK HSD стал примерно на 11 % меньше, чем в 0.8.4. На Jolion 2021 с магнитолой Harman A01G-R обычный журнал проводного Android Auto теперь отмечает короткие импульсы на входе и перед отправкой в магнитолу. Причина слышимых щелчков на этой модели ещё проверяется.
+
+**Что ещё проверяется.** В стендовых испытаниях при большой нагрузке картой и музыкой в CarLife встречались задержки звука. На Android 12 остаются различия в выключении экрана телефона по таймеру, а при восстановлении OBD после обрыва имеет значение режим защиты питания. Обновление поверх 0.8.4 и RC70 проверено на эмуляторах. Три последовательных подключения этой сборки к штатной магнитоле в автомобиле пока не подтверждены.
+
+<a id="v085-en"></a>
+
+## HSD 0.8.5 (238) and DriveDeck-HSD 0.7.5 (392)
+
+Requires Android 11 or later. Install both APKs over the previous official release. If DriveDeck 392 is already installed, update HSD alone. Android Auto requires a valid AA certificate accepted by your head unit.
+
+[Download HSD 0.8.5](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/HSD-0.8.5.apk) · [Download DriveDeck 0.7.5](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/DriveDeck-HSD-0.7.5-code392.apk)
+
+### Changes since 0.8.4
+
+1. **Mobile data during wireless projection.** HSD can use Wi-Fi for the head unit while maps and music use mobile data. If you previously joined the car network in Android settings, select the option to join the head unit's Wi-Fi through HSD where available. Turn off auto-connect for that network if Android joins it before HSD starts.
+2. **Reconnecting on the next drive.** HSD handles USB unplugging and reopening, including cases that required tapping Stop. DriveDeck can recover on Android 17. The dock button can return you to the car menu in wireless CarPlay. Android Auto handles the return from the camera and the car menu more reliably.
+3. **DriveDeck app windows.** Fixed crashes when swiping up from a home widget to select an app and freezes while closing a window. Switching between home, split screen and full screen has been improved. Full-screen navigation controls now have their own space along the edge.
+4. **Music, navigation and calls.** Android Auto can restore sound after a call when playback has already resumed. Wired Jolion receivers have improved mixing of prompts over music. CarPlay audio timing has been corrected, and the map's video stream leaves bandwidth for music on wired CarLife.
+5. **Calls through HSD.** Bluetooth headsets and the car's hands-free system take priority. Wired Android Auto, CarPlay and CarLife can carry calls on Android 12 or later when the phone recognises both the head unit speakers and microphone. Compatible wireless Android Auto setups can carry calls on Android 13 or later. A manual device selection lasts for the rest of the call.
+6. **DriveDeck settings backups.** Under System → Configuration and presets you can export settings as a ZIP, choose a folder in Android's file picker, or save straight to Downloads. The save and restore picker can now open on the projection display.
+7. **Maps and directions.** Fixed distances with thousands separators, including a turn 1,200 metres away being shown as 200 metres. Improved guidance updates when switching between Yandex Navigator and 2GIS. The details shown depend on the navigation app and instrument cluster. CarPlay pinch-to-zoom has been updated for receivers that report both contacts.
+8. **Car-Link (CarAuto Global).** Experimental USB and Wi-Fi modes are available. Video, audio, touch and reconnects have been tested with a software receiver. CarbitLink also handles additional head unit requests. Video startup on some factory CarAuto units and direct CarbitLink on Hongqi units reporting `license not found` still need confirmation.
+9. **Activation and app audio.** HSD reuses an existing Wi-Fi pairing. If Android disables wireless debugging and the desktop service needs to restart, settings can be opened from the notification. HSD indicates when playback capture needs Android's per-session permission.
+10. **Download size and Jolion audio diagnostics.** The universal HSD APK is about 11% smaller than 0.8.4. On wired Android Auto with the Jolion 2021 Harman A01G-R, the log can compare short impulses in the incoming music with those in outgoing audio packets. The audible clicks reported in the car are still under investigation.
+
+**Still under test.** Bench tests saw audio delays under heavy map and music load in CarLife, differences in phone screen timeouts on Android 12, and OBD reconnection issues with battery protection enabled. Upgrades from 0.8.4 and RC70 were tested on emulators. Three consecutive connections of this build to a factory head unit still need a field test.
+
+---
+
 # HSD 0.8.4 · Изменения в выпуске
 
 [English](#english)

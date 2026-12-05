@@ -1,20 +1,32 @@
-# HSD 0.8.4
+# HSD 0.8.5
 
 [Русский](README.md) · [What changed](#changes) · [Protocols](#connections) · [Setup](#setup)
 
-HSD runs your Android phone’s apps on the car’s built-in display. Open the navigator you already use, switch to your favourite player, or launch an app that is missing from the Android Auto catalogue. Apps and their data stay on the phone. Use the head unit’s touchscreen to control them.
+HSD brings Android phone apps to the car’s built-in display. Use your usual navigator and music player, control them from the head unit, or keep them side by side in DriveDeck. Apps and their data stay on your phone.
 
-**Android 11 or later** · [Download HSD 0.8.4 (167)](https://github.com/SadykovIV/HSD/releases/download/v0.8.4/HSD-0.8.4-code167.apk) · [Download DriveDeck-HSD 0.7.4 (374)](https://github.com/SadykovIV/HSD/releases/download/v0.8.4/DriveDeck-HSD-0.7.4-code374.apk)
+**Android 11 or later** · [Download HSD 0.8.5 (238)](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/HSD-0.8.5.apk) · [Download DriveDeck-HSD 0.7.5 (392)](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/DriveDeck-HSD-0.7.5-code392.apk)
 
 **Android Auto (AA) requires valid AA certificates accepted by the head unit.** Install the ZIP issued to you under **Settings → Certificates → Install from ZIP**. Select the installed profile in Android Auto mode and tap **Save**.
 
 **Choose your desktop.** DriveDeck has a dock for favourite apps and a two-window layout so you can keep your map next to your player. Android Desktop provides a separate display for phone apps. Samsung DeX is available on compatible Samsung phones. The CarBridge profile requires a compatible dashboard app installed separately.
 
+<a id="changes"></a>
+
+## What changed in 0.8.5
+
+- **Car Wi-Fi and mobile data can work together.** HSD uses the car network for projection while maps and music can use mobile data. For a manually configured connection, select the option to join the head unit's Wi-Fi through HSD.
+- **Reconnect on the next drive.** Fixed USB cases that required tapping Stop after unplugging. Improved Android 17 desktop recovery, return to Android Auto from the car menu, and the switch to the car interface in wireless CarPlay.
+- **DriveDeck windows and backups.** Fixed crashes when selecting an app from a home widget. Save your layout and presets as a ZIP directly to Downloads and restore them later.
+- **Music, calls and navigation.** Fixed silent music after calls in Android Auto and incorrect turn distances. Calls through HSD are available on compatible setups, with Bluetooth headsets and the car's hands-free system taking priority.
+- **Experimental USB and Wi-Fi Car-Link (CarAuto Global).** Video, audio and touch have been tested with a software receiver. Factory head unit compatibility depends on its firmware.
+
+[Full release notes](CHANGELOG.md#v085-en)
+
 <a id="gallery"></a>
 
 ## The car screen and the phone
 
-The first images are 1280 × 720 video frames decoded by a software head unit over wireless CarLife. The phone screenshots below show HSD on Android 14. Both APKs came from this release. Select an image to see it at full size.
+The first images are 1280 × 720 video frames decoded by a software head unit over wireless CarLife. The phone screenshots below show HSD on Android 14. The screenshots show HSD 0.8.4 and DriveDeck 0.7.4. Select an image to see it at full size.
 
 | Two phone apps side by side | DriveDeck app drawer |
 | --- | --- |
@@ -42,31 +54,6 @@ The first images are 1280 × 720 video frames decoded by a software head unit ov
 
 </details>
 
-<a id="changes"></a>
-
-## What changed in HSD 0.8.4 and DriveDeck 0.7.4
-
-1. **More ways to connect**. Wired WeLink, USB and Wi-Fi CarbitLink / EasyConnection, and experimental ICCOA Carlink are now available. DriveDeck can use these modes on head units that offer them. Wired ICCOA tests covered video, touch, cover art and instrument cluster directions. Wireless tests covered discovery and pairing.
-2. **Android Auto restores the picture after the camera**. Audio could keep playing while the screen stayed black after the car menu or reversing camera. When the head unit gives the display back to Android Auto, HSD now restores the desktop in the same session.
-3. **Calls from the car screen**. DriveDeck’s Phone screen offers a keypad, contacts, favourites and recent calls when the phone is unlocked and Android grants access. Accept or decline an incoming call on the head unit. For messenger calls, the available controls depend on the actions the app supplies to Android.
-4. **Notifications you can act on**. New messages appear in the centre. Swipe down anywhere along the top edge to open the shade where the gesture began. Expand a notification, use the app’s actions or reply inline if the app supports it. The handle can be moved or hidden.
-5. **Reconnecting wired Android Auto**. Android Auto distinguishes an unplugged cable from a temporary switch to the car menu. If the connection is lost, HSD sends the player a pause command. When the cable is plugged back in, HSD reopens the connection and checks whether Android has already granted USB access.
-6. **Hands-free calls independently of music**. Audio settings now have a separate call-audio switch. On Android 12 and later, calls can use the car’s Bluetooth hands-free profile or a USB device that Android recognises as having both a microphone and speakers. Music can use a different output.
-7. **Music and spoken directions**. CarPlay handles the brief delays in phone audio that caused gaps in music and guidance. When Bluetooth is selected for music, HSD no longer requests a music channel from the CarPlay receiver. Wired CarLife sends the player a pause command as soon as the cable is unplugged.
-8. **More responsive maps**. On the wired CarLife bench, median touch-to-picture latency under load was 147 ms after this change, down from 161 ms in the same test. In WeLink, bench tests covered pinch-to-zoom followed by a one-finger drag. Android Auto touch mapping at the edges of the display was also reworked.
-9. **CarbitLink after a call and at the start of a trip**. The car button sends projection to the background and keeps music playing. After a call the head unit can reopen the same desktop and resume touch. For Wi-Fi, select the car’s Bluetooth device. When it connects, HSD waits up to five minutes for EasyConnection and can request a hotspot on Android 16 and later if the system allows it.
-10. **Reopening wired CarbitLink**. If the head unit sends data from the previous USB connection on re-entry, HSD retries. A compatible receiver can now reopen the desktop from its own menu with the cable still plugged in.
-11. **Picture recovery in CarLife**. After a video restart, the receiver gets a fresh full frame even on a stationary map. A wireless CarLife receiver can also reopen an interrupted channel.
-12. **Wireless CarPlay at the start of a trip**. HSD can start connecting when the phone joins the car’s selected Bluetooth device. Enable this for your car. If Android restricts background launches, tap the notification to continue.
-13. **Picture size and interface scale**. The HSD home screen shows the actual CarLife session resolution. You can adjust resolution, interface scale, frame rate and bitrate manually. This lets you change button size independently of picture sharpness, within the head unit’s capabilities.
-14. **Directions and music on the instrument cluster**. Android Auto now handles the distance to a manoeuvre alongside the arrow and street name more reliably. CarLife handles cover art that arrives shortly after the track title. The car determines what its instrument cluster or head-up display can show.
-15. **DriveDeck widgets and navigation**. Tapping the cover opens the active player when that option is enabled. NavRadio+ can show the station name, frequency and logo. Pinned dock apps launch correctly, the optional Home button works inside the dialer, and you can hide the car button.
-16. **Keyboard and phone-screen dimming**. DriveDeck’s Display → Keyboard setting lets you choose the phone or head unit for text entry. Reconnect to apply the change. The head unit’s on-screen keyboard requires support from Android. Touching the head unit now preserves HSD’s phone-screen dimming.
-17. **Installing Android Auto certificates**. HSD has one place to install an issued ZIP manually. Android Auto mode lists installed profiles and shows which is selected. You can inspect certificate details and assign a separate profile to each head unit.
-18. **First-time setup and settings**. The wizard guides you through desktop selection, permissions and activation. Wi-Fi activation can reuse an existing pairing. Picture, audio, phone screen and maintenance settings now include short explanations below their names.
-19. **Speed warnings and OBD in DriveDeck**. Choose how far over the speed limit you can go before a warning sounds, from 0 to 20 km/h. If another DriveDeck process is using the OBD adapter, the app explains the wait and retries.
-20. **Less repeated work on the phone**. HSD processes fewer duplicate frames when the picture is still and makes fewer temporary copies of audio and video data. In-car battery life was not measured.
-
 <a id="connections"></a>
 
 ## Head unit compatibility
@@ -78,6 +65,7 @@ The first images are 1280 × 720 video frames decoded by a software head unit ov
 | Apple CarPlay | Bluetooth + Wi-Fi or USB | Wired mode is experimental. It requires the correct USB role, iAP2 and USB NCM networking on the head unit. |
 | WeLink (Mapbar A1) | USB | Requires a compatible WeLink receiver. |
 | CarbitLink / EasyConnection | USB or Wi-Fi | Experimental. Join the head unit’s Wi-Fi or use the phone’s hotspot. Music uses the car’s Bluetooth connection. |
+| Car-Link (CarAuto Global) | USB or Wi-Fi | Experimental mode for head units that offer CarAuto Global. |
 | Huawei HiCar | Bluetooth + Wi-Fi or USB (NCM) | Experimental. Wired use requires a head unit that supports USB NCM. |
 | ICCOA Carlink | USB, car hotspot or Wi-Fi Direct | Experimental. Wired video and touch, and wireless discovery and pairing, were verified on the bench. Wireless projection on a factory head unit still needs confirmation. |
 
