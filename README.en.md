@@ -1,10 +1,12 @@
-# HSD 0.8.5
+# HSD 0.8.6
 
 [Русский](README.md) · [What changed](#changes) · [Protocols](#connections) · [Setup](#setup)
 
 HSD brings Android phone apps to the car’s built-in display. Use your usual navigator and music player, control them from the head unit, or keep them side by side in DriveDeck. Apps and their data stay on your phone.
 
-**Android 11 or later** · [Download HSD 0.8.5 (238)](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/HSD-0.8.5.apk) · [Download DriveDeck-HSD 0.7.5 (392)](https://github.com/SadykovIV/HSD/releases/download/v0.8.5/DriveDeck-HSD-0.7.5-code392.apk)
+**Warning.** One user reported a sudden increase to maximum volume during an incoming call. The affected version is unknown. Head unit volume has not been verified for 0.8.6. Do not try to reproduce the volume spike. If it occurs, stop using HSD as soon as it is safe to do so. Audio interruptions and video delays are possible. Vehicle testing of this pair is incomplete.
+
+**Android 11 or later** · [Download HSD 0.8.6 (298)](https://github.com/SadykovIV/HSD/releases/download/v0.8.6/HSD-0.8.6.apk) · [Download DriveDeck-HSD 0.7.8 (413)](https://github.com/SadykovIV/HSD/releases/download/v0.8.6/DriveDeck-HSD-0.7.8-code413.apk)
 
 **Android Auto (AA) requires valid AA certificates accepted by the head unit.** Install the ZIP issued to you under **Settings → Certificates → Install from ZIP**. Select the installed profile in Android Auto mode and tap **Save**.
 
@@ -12,15 +14,15 @@ HSD brings Android phone apps to the car’s built-in display. Use your usual na
 
 <a id="changes"></a>
 
-## What changed in 0.8.5
+## What changed in 0.8.6
 
-- **Car Wi-Fi and mobile data can work together.** HSD uses the car network for projection while maps and music can use mobile data. For a manually configured connection, select the option to join the head unit's Wi-Fi through HSD.
-- **Reconnect on the next drive.** Fixed USB cases that required tapping Stop after unplugging. Improved Android 17 desktop recovery, return to Android Auto from the car menu, and the switch to the car interface in wireless CarPlay.
-- **DriveDeck windows and backups.** Fixed crashes when selecting an app from a home widget. Save your layout and presets as a ZIP directly to Downloads and restore them later.
-- **Music, calls and navigation.** Fixed silent music after calls in Android Auto and incorrect turn distances. Calls through HSD are available on compatible setups, with Bluetooth headsets and the car's hands-free system taking priority.
-- **Experimental USB and Wi-Fi Car-Link (CarAuto Global).** Video, audio and touch have been tested with a software receiver. Factory head unit compatibility depends on its firmware.
+- **DriveDeck.** Updated the return to split screen, widget selection and settings sliders. The microphone indicator and clock now have separate space in the dock.
+- **Android Auto.** Music packets can be sent between parts of a large USB video frame. Changes also cover cable reconnection, audio focus and a separate guidance channel for compatible head units.
+- **Navigation.** HSD can read manoeuvres from other navigation apps through notification access. If a route is missing, select the app under additional navigators.
+- **CarLife and CarPlay.** Updated player selection after returning from the factory radio in CarLife. CarPlay can retry display mode negotiation and resume audio after a pause.
+- **Setup and logs.** Reopen the setup wizard from the maintenance section in Settings. Combined HSD and DriveDeck logs can span midnight.
 
-[Full release notes](CHANGELOG.md#v085-en)
+[Full release notes and limitations](CHANGELOG.md#v086-en)
 
 <a id="gallery"></a>
 

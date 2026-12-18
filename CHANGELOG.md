@@ -1,3 +1,58 @@
+# HSD 0.8.6 (298) и DriveDeck-HSD 0.7.8 (413)
+
+**Внимание.** Есть сообщение о резком росте громкости до максимума при входящем звонке. Версия в этом сообщении не установлена. Для 0.8.6 громкость на штатной магнитоле не проверена. Не пытайтесь воспроизвести скачок. Если он возник, прекратите использование HSD, как только это можно сделать безопасно. Возможны паузы звука и задержки изображения. Проверки в автомобиле для этой пары не завершены.
+
+[Скачать HSD 0.8.6 (298)](https://github.com/SadykovIV/HSD/releases/download/v0.8.6/HSD-0.8.6.apk) · [Скачать DriveDeck-HSD 0.7.8 (413)](https://github.com/SadykovIV/HSD/releases/download/v0.8.6/DriveDeck-HSD-0.7.8-code413.apk) · [English](#v086-en)
+
+## Что изменилось после 0.8.5
+
+- **DriveDeck.** Изменили возврат к двум окнам после закрытия полноэкранного приложения, выбор виджета и работу ползунка в настройках. В доке разнесли часы и индикатор микрофона.
+- **Android Auto.** При медленной передаче видеокадра по USB HSD может отправлять музыку между его частями. Обновили обработку повторного подключения кабеля и запроса звукового фокуса. Для совместимых магнитол доступен отдельный канал подсказок.
+- **Навигация.** Манёвры можно получать из уведомлений других навигаторов. Если маршрут не определяется, выберите приложение в разделе «Дополнительные навигаторы» и проверьте доступ к уведомлениям.
+- **CarLife и CarPlay.** В CarLife изменили возврат к плееру после штатного радио. В CarPlay добавили повторное согласование режима экрана и доработали возобновление звука.
+- **Настройка и журнал.** Мастер можно открыть заново через «Настройки → Обслуживание → Повторить настройку». Общий журнал HSD и DriveDeck показывает интервал поездки, даже если она закончилась на следующий день.
+
+## Установка и известные ограничения
+
+Android 11 и новее. Завершите соединение с автомобилем и сохраните настройки. Установите оба APK поверх обычного выпуска, сначала DriveDeck-HSD, затем HSD. HSD Test устанавливается отдельно. Если у вас локальная 0.8.6 (274), обновите HSD вручную. Для Android Auto требуется действительный сертификат, который принимает магнитола.
+
+На стенде при работе карты с музыкой встречались паузы в CarLife и Android Auto. После блокировки телефона возможны задержка отклика или остановка видео, после перебоев USB — старые кадры. На Android 11–12L возможна потеря отклика после блокировки, на Android 12 экран иногда остаётся включённым при видео CarLife.
+
+Если заметили проблему, сообщите коды обеих сборок, модели телефона и магнитолы, версию Android, способ подключения и время события. При наличии приложите обезличенный журнал HSD и DriveDeck. Не отправляйте ключи, сертификаты и личные данные.
+
+<a id="v086-en"></a>
+
+## HSD 0.8.6 (298) and DriveDeck-HSD 0.7.8 (413)
+
+**Warning.** One user reported a sudden increase to maximum volume during an incoming call. The affected version is unknown. Head unit volume has not been verified for 0.8.6. Do not try to reproduce the volume spike. If it occurs, stop using HSD as soon as it is safe to do so. Audio interruptions and video delays are possible. Vehicle testing of this pair is incomplete.
+
+[Download HSD 0.8.6 (298)](https://github.com/SadykovIV/HSD/releases/download/v0.8.6/HSD-0.8.6.apk) · [Download DriveDeck-HSD 0.7.8 (413)](https://github.com/SadykovIV/HSD/releases/download/v0.8.6/DriveDeck-HSD-0.7.8-code413.apk)
+
+### Changes since 0.8.5
+
+- **DriveDeck.** Updated the return to split screen, widget selection and settings sliders. The microphone indicator and clock now have separate space in the dock.
+- **Android Auto.** Music packets can be sent between parts of a large USB video frame. Changes also cover cable reconnection, audio focus and a separate guidance channel for compatible head units.
+- **Navigation.** HSD can read manoeuvres from other navigation apps through notification access. If a route is missing, select the app under additional navigators.
+- **CarLife and CarPlay.** Updated player selection after returning from the factory radio in CarLife. CarPlay can retry display mode negotiation and resume audio after a pause.
+- **Setup and logs.** Reopen the setup wizard from the maintenance section in Settings. Combined HSD and DriveDeck logs can span midnight.
+
+### Installation and known limitations
+
+Android 11 or later. Disconnect from the car and back up your settings. Update both apps over the regular release, starting with DriveDeck-HSD. HSD Test installs separately. If you have local build 0.8.6 (274), update HSD manually. Android Auto requires a valid certificate accepted by the head unit.
+
+Bench tests showed intermittent audio gaps with maps and music in CarLife and Android Auto. Touch response or video may stall after the phone locks. Delayed video frames may appear after USB recovery. On Android 11–12L, touch may stop responding after lock. Android 12 can keep the phone display on during CarLife video.
+
+If you encounter a problem, include both build numbers, phone and head unit models, Android version, connection type and event time. Attach a redacted HSD and DriveDeck log if available. Omit keys, certificates and personal data.
+
+## SHA-256
+
+```
+f2ae8243532de535ba4ea27a1c33a1b43ef56e0a649e8897b8d82135209d0149  HSD-0.8.6.apk
+c08ba37ad2575fdc0c1bdbfab8e925ee31555cbbb2784758fdff7470d4ddff55  DriveDeck-HSD-0.7.8-code413.apk
+```
+
+---
+
 # HSD 0.8.5 (238) и DriveDeck-HSD 0.7.5 (392)
 
 Для Android 11 и новее. Установите оба APK поверх предыдущего официального выпуска. Если у вас уже DriveDeck 392, достаточно обновить HSD. Для Android Auto нужен действительный сертификат AA, который принимает ваша магнитола.
